@@ -1,0 +1,1 @@
+UPDATE public.system_settings SET value = '"TestApp"' WHERE key = 'app_name';

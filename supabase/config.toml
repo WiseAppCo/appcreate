@@ -1,0 +1,58 @@
+project_id = "YOUR_SUPABASE_PROJECT_ID"
+
+[functions.analyze-website]
+verify_jwt = false
+
+[functions.reset-demo-data]
+verify_jwt = false
+
+[functions.stripe-checkout]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.stripe-portal]
+verify_jwt = false
+
+[functions.paypal-checkout]
+verify_jwt = false
+
+[functions.paypal-webhook]
+verify_jwt = false
+
+[functions.paypal-billing]
+verify_jwt = false
+
+[functions.coinbase-checkout]
+verify_jwt = false
+
+[functions.coinbase-webhook]
+verify_jwt = false
+
+[functions.process-build]
+verify_jwt = false
+
+[functions.ai-assistant]
+verify_jwt = false
+
+[functions.send-email]
+verify_jwt = false
+
+[functions.validate-apk]
+verify_jwt = false
+
+[functions.storage-admin]
+verify_jwt = false
+
+[functions.test-storage-connection]
+verify_jwt = false
+
+[functions.appetize-upload]
+verify_jwt = false
+
+[functions.codemagic-webhook]
+verify_jwt = false
+
+[functions.cloud-build-status]
+verify_jwt = false

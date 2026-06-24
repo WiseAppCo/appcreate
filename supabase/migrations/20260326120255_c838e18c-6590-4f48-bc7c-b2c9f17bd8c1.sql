@@ -1,0 +1,1 @@
+DELETE FROM api_configurations WHERE provider = 'codemagic' AND id IN ('03379d80-0133-4e51-9cc6-fc5fde23f7b6', 'fe90fc18-4a4e-4bcb-aa0a-cf97e2763847'); UPDATE api_configurations SET config = jsonb_set(config, '{app_id}', '"69c51f5a9ade8b2bd0bc98da"') WHERE id = '8cc4615c-8158-4f91-bc73-924038c176fb';

@@ -1,0 +1,1 @@
+UPDATE public.app_builds SET status = 'failed', error_message = 'Build timed out — no progress received from cloud provider.', updated_at = now() WHERE id = '7ee98361-2a74-4e3e-a93c-91dfab831aec';
